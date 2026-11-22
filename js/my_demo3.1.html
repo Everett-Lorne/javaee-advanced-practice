@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <!-- <input type="text" name="" id="" value="我是一个input框"><h1>1111</h1></input> -->
+    <!-- <div></div> -->
+    <!-- <div> style="font-size: 20px;">我是一个文本</div> -->
+    <div id="box" style="color: blue; font-size: 20px;">我是一个div</div>
+    <script>
+    //    let val = $(":text").val();
+    //    console.log(val);
+    //    let text = $(":text").html(); //好像无法取到包括html标签的元素内容
+    //    console.log(text);
+    //    let text2 = $(":text").text();
+    //    console.log(text2);
+    //    $("div").html("<div>111<h2>3333<h3>4444</h3></h2></div>")
+    //    let style = $("#box").attr("style");
+    //    console.log(style);
+    //    let color = $("#box").css("color");
+    //    console.log(color);
+       let fontSize = $("#box").css("font-size", "16px");
+    //    console.log(fontSize);
+    //    console.log($("#box").attr("style"));
+       let style1 = $("#box").css("style");
+       console.log(style1);
+       let color = $("#box").css("color");
+       console.log(color);
+
+    //    $("#box").attr("style", "color: red");
+    //    let style = $("#box").attr("style");
+    //    console.log(style);
+
+    //    let fontWeight = $("#box").css("font-weight");
+    </script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery 实验</title>
+    <script src="jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <div id="box" style="color: blue; font-size: 20px;">
+        我是一个div
+    </div>
+
+    <script>
+        // 1. 读取整个行内 style
+        console.log("初始style:",
+            $("#box").attr("style"));
+
+        // 2. 读取 CSS 颜色
+        console.log("初始颜色:",
+            $("#box").css("color"));
+
+        // 3. 读取字体大小
+        console.log("初始字体大小:",
+            $("#box").css("font-size"));
+
+        // 4. 修改字体大小
+        const result = $("#box").css("font-size", "16px");
+
+        // 5. 查看设置方法返回的对象
+        console.log("设置方法的返回值:", result);
+
+        // 6. 读取修改后的字体大小
+        console.log("修改后的字体大小:",
+            $("#box").css("font-size"));
+
+        // 7. 再次读取整个行内 style
+        console.log("修改后的style:",
+            $("#box").attr("style"));
+
+        // 8. 尝试通过 css 读取 style
+        console.log("css('style'):",
+            $("#box").css("style"));
+
+        // 9. 设置整个行内 style
+        $("#box").attr("style", "color: red;");
+
+        // 10. 再次读取
+        console.log("最终style:",
+            $("#box").attr("style"));
+
+        console.log("最终颜色:",
+            $("#box").css("color"));
+
+        console.log("最终字体大小:",
+            $("#box").css("font-size"));
+    </script>
+</body>
+</html>

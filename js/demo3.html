@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+    <!-- 1 -->
+    <script>
+        $(document).ready(function () {
+
+        })
+    </script>
+
+    <!-- 2 -->
+    <button type="button" id="hide">点我消失</button>
+    <script>
+        $(document).ready(function () {
+            $("#hide").click(function () {
+                $(this).hide();
+            })
+        })
+    </script>
+
+    <!-- 3 -->
+    <script>
+        $(); /* 文档加载完成 */
+        $(function () {
+
+        });
+    </script>
+
+    <!-- 4 -->
+    <div>
+        <h1>我是一级标题</h1>
+    </div>
+    <p class="pdemo">java117班</p>
+    <script>
+        let text = $("div").text();
+        console.log(text);
+        let p = $(".pdemo").text();
+        console.log(p);
+
+        let text2 = $("div").html();
+        console.log(text2);
+        console.log($(".pdemo").html());
+    </script>
+
+    <input type="text" name="" id="input框" value="我是一个input框">
+    <script>
+        let val1 = $(":text").text;
+        let val2 = $(":text").html;
+        let val3 = $(":text").val;
+        console.log(val1);
+        console.log(val2);
+        console.log(val3);
+
+        let val11 = $(":text").text();
+        let val22 = $(":text").html();
+        let val33 = $(":text").val();
+        console.log(val11);
+        console.log(val22);
+        console.log(val33);
+    </script>
+
+    <!-- 5 -->
+    <p class="pdemo">java117班</p>
+    <button type="button" id="change">点我变变变</button>
+    <div id="5h">
+        <h1>我是一级标题</h1>
+    </div>
+    <script>
+        $(".pdemo").text("111");
+        $("#change").click(function () {
+            $(".pdemo").text("222");
+            $("#5h").html("<h2>我是二级标题</h2>");
+            $("#input框").val("我变啦！")
+            $("#change").click(function () {
+                $("#5h").text("<h2>我是二级标题</h2>");
+            })
+        });
+    </script>
+
+    <!-- 6 -->
+    <a href="https://www.jd.com/">超链接</a>
+    <script>
+        let href = $("a").attr("href");
+        console.log(href);
+        $("a").attr("href", "https://baidu.com");
+    </script>
+
+    <!-- 7 -->
+    <img src="../html/rose.jpg" width="200px">
+    <script>
+        $("img").click(function () {
+            let imgSrc = $("img").attr("src");
+            console.log(imgSrc);
+            if (imgSrc == "../html/rose.jpg") {
+                $(this).attr("src", "../html/images/dog.jpg");
+            } else {
+                $(this).attr("src", "../html/rose.jpg");
+            }
+        })
+    </script>
+
+    <!-- 8 -->
+    <div style="font-size: 36px;" id="8div">我是一个文本</div>
+    <script>
+        let fontSize = $("#8div").css("font-size");
+        console.log(fontSize);
+        $("#8div").css("font-size", "16px");
+    </script>
+
+    <!-- 9 -->
+    <ol id="9ol">
+        <li>List item 1</li>
+        <li>List item 2</li>
+        <li>List item 3</li>
+    </ol>
+    <br />
+    <img src="../html/rose.jpg" id="9img">
+    <script>
+        $("#9ol").append("我是append");
+        $("#9ol").prepend("我是prepend");
+        $("#9ol").after("我是after");
+        $("#9ol").before("我是before");
+    </script>
+
+    <!-- 10 -->
+    <ol id="10ol">
+        1111
+        <li>List item 1</li>
+        <li>List item 2</li>
+        <li>List item 3</li>
+    </ol>
+    <button type="button" id="10button1">点我删除</button>
+    <button type="button" id="10button2">点我清空</button>
+    <script>
+        $("#10button1").click(function () {
+            $("#10ol").remove();
+        });
+        $("#10button2").click(function () {
+            $("#10ol").empty();
+        });
+    </script>
+
+</body>
+
+</html>
