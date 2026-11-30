@@ -1,0 +1,26 @@
+
+# Java 编译产物
+*.class
+target/
+build/
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# JavaScript 依赖及构建产物
+node_modules/
+dist/
+coverage/
+
+# 日志文件
+*.log
+
+# Windows / macOS 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
