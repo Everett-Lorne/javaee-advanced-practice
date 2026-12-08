@@ -8,6 +8,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class HelloController {
     @RequestMapping("/hello")
     public Integer hello() {
+        int a = 10 / 0;
         return 1000;
     }
 }

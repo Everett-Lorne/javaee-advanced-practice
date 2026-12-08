@@ -23,18 +23,45 @@
 	<properties>
 		<java.version>17</java.version>
 	</properties>
+<!--	<packaging>war</packaging>-->
 
 	<dependencies>
+<!--		<dependency>-->
+<!--			<groupId>org.springframework</groupId>-->
+<!--			<artifactId>spring-core</artifactId>-->
+<!--			<version>6.2.1</version>-->
+<!--			<scope>compile</scope>-->
+
+<!--&lt;!&ndash;			<dependency>&ndash;&gt;-->
+<!--&lt;!&ndash;				<groupId>org.springframework</groupId>&ndash;&gt;-->
+<!--&lt;!&ndash;				<artifactId>spring-core</artifactId>&ndash;&gt;-->
+<!--&lt;!&ndash;				<version>6.2.3</version>&ndash;&gt;-->
+<!--&lt;!&ndash;				<scope>compile</scope>&ndash;&gt;-->
+<!--&lt;!&ndash;			</dependency>&ndash;&gt;-->
+
+<!--		</dependency>-->
 
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
+<!--			<exclusions>-->
+<!--				<exclusion>-->
+<!--					<artifactId>spring-core</artifactId>-->
+<!--					<groupId>org.springframework</groupId>-->
+<!--				</exclusion>-->
+<!--			</exclusions>-->
 		</dependency>
 
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
+<!--			<exclusions>-->
+<!--				<exclusion>-->
+<!--					<artifactId>spring-core</artifactId>-->
+<!--					<groupId>org.springframework</groupId>-->
+<!--				</exclusion>-->
+<!--			</exclusions>-->
 		</dependency>
 
 	</dependencies>
