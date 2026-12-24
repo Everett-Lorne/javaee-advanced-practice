@@ -1,5 +1,6 @@
 package com.bit.springmvc;
 
+import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
 
@@ -19,7 +20,10 @@ public class RequestController {
     }
 
     @RequestMapping("/r2")
-    public String r2(Integer age) {
+    public String r2(Integer age, HttpServletRequest request) {
+        String age1 = request.getParameter("age");
+        Integer age2 = Integer.valueOf(age1);
+//        return age2;
         return "接收到参数：" + age;
     }
 

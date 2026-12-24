@@ -4,6 +4,16 @@ public class Person {
     private String name;
     private Integer age;
     private Integer gender;
+
+    public Person() {
+    }
+
+    public Person(String name, Integer age, Integer gender) {
+        this.name = name;
+        this.age = age;
+        this.gender = gender;
+    }
+
     private String email;
 
     public String getEmail() {
