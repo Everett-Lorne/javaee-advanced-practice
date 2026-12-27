@@ -8,6 +8,28 @@
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/login.css">
     <script type="text/javascript" src="js/jquery.min.js"></script>
+    <style>
+        .container-login {
+            width: min(90%, 800px);
+            margin: 0 auto;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .container-pic,
+        .login-dialog {
+            flex: 0 0 auto;
+        }
+
+        .container-pic img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
 </head>
 
 <body>
@@ -33,7 +55,22 @@
     <script src="js/jquery.min.js"></script>
     <script>
         function login() {
-            location.href = "book_list.html";
+            // TODO 参数校验
+            $.ajax({
+                type: "post",
+                url: "/user/login",
+                data: {
+                    name: $("#userName").val(),
+                    password: $("#password").val()
+                },
+                success: function (result) {
+                    if (result) {
+                        location.href = "book_list.html";
+                    } else {
+                        alert("账号或密码错误");
+                    }
+                }
+            });
         }
     </script>
 </body>

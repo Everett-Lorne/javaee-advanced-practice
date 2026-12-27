@@ -5,13 +5,14 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
+		<!--		<version>4.0.10</version>-->
 		<version>3.5.7</version>
-		<relativePath/>
+		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.bit</groupId>
-	<artifactId>springmvc-demo1</artifactId>
+	<artifactId>spring-book-demo</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>springmvc-demo2</name>
+	<name>spring-book-demo</name>
 	<description/>
 	<url/>
 	<licenses>
@@ -28,17 +29,23 @@
 	</scm>
 	<properties>
 		<java.version>17</java.version>
+		<name>zhangsan</name>
+		<age>17</age>
 	</properties>
 	<dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
+			<!--			<artifactId>spring-boot-starter-webmvc</artifactId>-->
 			<artifactId>spring-boot-starter-web</artifactId>
+			<!--			<version>3.5.7</version>-->
 		</dependency>
-
+		<!--		<name></name>-->
 
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
+			<!--			<artifactId>spring-boot-starter-webmvc-test</artifactId>-->
 			<artifactId>spring-boot-starter-test</artifactId>
+			<!--			<version>3.5.7</version>-->
 			<scope>test</scope>
 		</dependency>
 
