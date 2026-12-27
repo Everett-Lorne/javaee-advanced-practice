@@ -1,12 +1,14 @@
 package com.bit.book.dao;
 
 import com.bit.book.entity.BookInfo;
+import org.springframework.stereotype.Component;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
+@Component
 public class BookDao {
     public List<BookInfo> mockData() {
         List<BookInfo> bookInfos = new ArrayList<>();
